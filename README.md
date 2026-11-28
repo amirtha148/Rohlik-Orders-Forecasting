@@ -75,7 +75,7 @@ The final solution incorporates a single LGBMRegressor with hyper-parameter tuni
 - Matplotlib/Seaborn (for visualization)
 
 ---
-Reference: thanks to these kind sharing on Kaggle.
+Reference: 
 * https://www.kaggle.com/code/ondrejmajor/rohlik-orders-prediction-xgboost-w-result-plots#Load-models-and-predict-the-test-dataset
 * https://www.kaggle.com/code/rabieelkharoua/rohlik-competition-8-ready-to-use-scripts
 * https://www.kaggle.com/code/leonhardhochfilzer/3rd-place-solution-rohlik-orders-forecasting
